@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Builds the StayArrwhile organisation profile artwork: node build.cjs",
+  "dependencies": {
+    "fontkit": "^3.0.0"
+  }
+}
