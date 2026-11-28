@@ -149,8 +149,8 @@ function voyage() {
   const ports = [
     { x: 190, st: '● DOCKED', col: C.sea, v: 'v0.4.0', t: 'The autopilot' },
     { x: 490, st: '○ NEXT', col: C.brass, v: 'v0.4.1 – v0.6', t: 'More hands-off' },
-    { x: 790, st: '○ AHEAD', col: C.muted, v: 'v0.7.0', t: 'Friends aboard' },
-    { x: 1090, st: '○ LANDFALL', col: C.brass, v: 'v1.0', t: 'Open to all' },
+    { x: 790, st: '○ AHEAD', col: C.muted, v: 'v0.7', t: 'Public beta' },
+    { x: 1090, st: '○ LANDFALL', col: C.brass, v: 'v1.0', t: 'Stable release' },
   ]
   const labels = ports.map((p, i) =>
     status(p.st[0], p.st.slice(2), 22, p.x, sea + 70, { fill: p.col, anchor: 'middle' }).el +
@@ -175,7 +175,7 @@ ${frame(W, H)}`
   return svg({
     w: W, h: H, css, body,
     title: 'The voyage to v1.0',
-    desc: 'The sofa on its wave at the first port. Docked: v0.4.0, the autopilot. Next: v0.4.1 to v0.6, more hands-off. Ahead: v0.7.0, friends aboard. Landfall: v1.0, open to all.',
+    desc: 'The sofa on its wave at the first port. Docked: v0.4.0, the autopilot. Next: v0.4.1 to v0.6, more hands-off. Ahead: v0.7, the public beta, code open. Landfall: v1.0, the stable release.',
   })
 }
 

@@ -7,6 +7,11 @@
   Films, series, music, indexers, subtitles and requests, instead of Radarr, Sonarr, Lidarr, Prowlarr, Bazarr and Seerr. One binary, one Docker image, one calm place to look.
 </p>
 
+<p align="center">
+  <b>Not released yet.</b> StayArrwhile is in private testing on a real homelab.<br>
+  A public beta, with the code open, is planned from v0.7, around the new year.
+</p>
+
 <br>
 
 <h3 align="center">Browse it like a cinema</h3>
@@ -69,15 +74,15 @@
 
 <br>
 
-<h3 align="center">Setting sail at v1.0</h3>
+<h3 align="center">Setting sail</h3>
 
 <p align="center">
-  <img src="assets/voyage.svg" width="100%" alt="The voyage. ● Docked: v0.4.0, the autopilot. ○ Next: v0.4.1 to v0.6, more hands-off. ○ Ahead: v0.7.0, friends aboard. ○ Landfall: v1.0, open to all.">
+  <img src="assets/voyage.svg" width="100%" alt="The voyage. ● Docked: v0.4.0, the autopilot. ○ Next: v0.4.1 to v0.6, more hands-off. ○ Ahead: v0.7, the public beta, code open. ○ Landfall: v1.0, the stable release.">
 </p>
 
 <p align="center">
-  Tested release by release on a real homelab. Friends come aboard at v0.7.0, and at v1.0 the code goes public.<br>
-  <b>Follow this organisation to see it sail.</b>
+  Tested release by release on a real homelab. The public beta opens around v0.7, near the new year, with the code open too; v1.0 is the stable release.<br>
+  <b>Follow this organisation to know when it sets sail.</b>
 </p>
 
 <br>
