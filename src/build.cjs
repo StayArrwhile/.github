@@ -147,8 +147,8 @@ ${frame(W, H)}`
 function voyage() {
   const W = 1280, H = 392, sea = 158
   const ports = [
-    { x: 190, st: '● DOCKED', col: C.sea, v: 'v0.4.0', t: 'The autopilot' },
-    { x: 490, st: '○ NEXT', col: C.brass, v: 'v0.4.1 – v0.6', t: 'More hands-off' },
+    { x: 190, st: '● DOCKED', col: C.sea, v: 'v0.4.1', t: 'Many at once' },
+    { x: 490, st: '○ NEXT', col: C.brass, v: 'v0.4.2 – v0.6', t: 'Follow a person' },
     { x: 790, st: '○ AHEAD', col: C.muted, v: 'v0.7', t: 'Public beta' },
     { x: 1090, st: '○ LANDFALL', col: C.brass, v: 'v1.0', t: 'Stable release' },
   ]
@@ -175,7 +175,7 @@ ${frame(W, H)}`
   return svg({
     w: W, h: H, css, body,
     title: 'The voyage to v1.0',
-    desc: 'The sofa on its wave at the first port. Docked: v0.4.0, the autopilot. Next: v0.4.1 to v0.6, more hands-off. Ahead: v0.7, the public beta, code open. Landfall: v1.0, the stable release.',
+    desc: 'The sofa on its wave at the first port. Docked: v0.4.1, many at once. Next: v0.4.2 to v0.6, follow a person. Ahead: v0.7, the public beta, code open. Landfall: v1.0, the stable release.',
   })
 }
 
