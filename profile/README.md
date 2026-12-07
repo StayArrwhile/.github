@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/StayArrwhile/StayArrwhile">
-    <img src="https://github.com/StayArrwhile/StayArrwhile/raw/main/assets/hero-reel.webp" width="100%" alt="A short tour of StayArrwhile: Home, Discover with a preview card, Shōgun's page and episodes, the Films grid, Daft Punk's albums, Ctrl K finding Dune: Part Two, the VPN guard pausing and resuming downloads, a whole library's quality profile change, and the app on three phones.">
+    <img src="https://github.com/StayArrwhile/StayArrwhile/raw/main/docs/assets/hero-reel.webp" width="100%" alt="A short tour of StayArrwhile: Home, Discover with a preview card, Shōgun's page and episodes, the Films grid, Daft Punk's albums, Ctrl K finding Dune: Part Two, the VPN guard pausing and resuming downloads, a whole library's quality profile change, and the app on three phones.">
   </a>
 </p>
 
@@ -39,7 +39,7 @@
   <a href="https://github.com/StayArrwhile/StayArrwhile#switching-from-the-arrs">Switching from the *arrs</a> ·
   <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/ROADMAP.md">Roadmap</a> ·
   <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/CONTRIBUTING.md">Contributing</a> ·
-  <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/SECURITY.md">Security</a>
+  <a href="https://github.com/StayArrwhile/StayArrwhile/blob/main/.github/SECURITY.md">Security</a>
 </p>
 
 <p align="center"><sub>The pictures come from a showcase instance: well-known titles with their real posters, an invented household and fake downloads.<br>This product uses the TMDB API but is not endorsed or certified by TMDB.</sub></p>
